@@ -12,14 +12,14 @@ The chemical sensor board used by the nodes measures the airborne concentration 
 
 The sensor board consists of multiple chemical pallets which generate an electrical current in response to each of these gasses. Once we measure these electrical currents, we indirectly derive the concentration. We now go into the details of how this this process works.
 
-As a starting point, SPEC has already calibrated each board individual and has provided us the following data:
+As a starting point, SPEC has already calibrated each board individually and has provided us the following data:
 
 * Zero current factor for each gas.
 * Temperature sensitivity for each gas.
 * Current sensitivity for each gas.
 * Cross sensitivity matrix covering each pair of gasses.
 
-Given this data, we now proceed to the rest of the process:
+Given this data, we now continue with the rest of the process:
 
 Step 1: Sample current sensors for all chemical pallets and four onboard temperature sensors.
 
