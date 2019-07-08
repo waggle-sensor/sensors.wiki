@@ -15,9 +15,9 @@ The sensor board consists of multiple chemical pallets which generate an electri
 As a starting point, SPEC has already calibrated each board individually and has provided us the following data:
 
 * Zero current factor for each gas.
-* Temperature sensitivity for each gas.
+* Temperature sensitivity of the zero current for each gas.
 * Current sensitivity for each gas.
-* Cross sensitivity matrix covering each pair of gasses.
+* Cross sensitivity matrix covering all the gasses.
 
 Given this data, we now continue with the rest of the process:
 
@@ -37,7 +37,7 @@ Step 4: Compute the uncorrected PPM from the current for each gas.
 UncorrectedPPM = (MeasuredCurrent - ZeroCurrent) / CurrentSensitivity [For Each Gas]
 ```
 
-Step 5: Compute the PPMs from uncorrected PPMs by applying the cross sensitivity matrix. This is to account for possible similarity in the electrochemical sensors for each gas.
+Step 5: Compute the PPMs from uncorrected PPMs by applying the cross sensitivity matrix. This is to account for possible cross sensitivities in the electrochemical sensors.
 
 ```
 PPMs = M * UncorrectedPPMs [Combined Gasses]
